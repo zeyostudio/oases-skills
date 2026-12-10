@@ -30,7 +30,8 @@ A short briefing: what changed, who did it, what needs an answer.
 ## Rules
 
 - State the period and the scope covered: "In the Oases you follow, since Monday".
-- `whats_new` returns each change once: Oases moves this app's bookmark forward. Give the full briefing the first time; it cannot be asked for again.
+- `whats_new` returns each change once: Oases moves this app's bookmark forward. Give the full briefing the first time.
+- To go over a period again, or when the user gives a date, call `whats_new` with `since`: it lists what was added from that moment and leaves the bookmark where it is. It covers additions only; say that removals and moves are not in it.
 - What this same AI app did is not in `whats_new`. Say so if the user expects to see it.
 - Never call `mark_notifications_read` without asking.
 - Nothing changed is a fine answer: say it in one line.
