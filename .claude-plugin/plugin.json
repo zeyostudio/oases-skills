@@ -14,5 +14,6 @@
     "places",
     "memory"
   ],
-  "privacyPolicyUrl": "https://www.oases.so/privacy"
+  "privacyPolicyUrl": "https://www.oases.so/privacy",
+  "license": "MIT"
 }

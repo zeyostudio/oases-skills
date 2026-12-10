@@ -1,0 +1,11 @@
+{
+  "name": "oases-skills",
+  "owner": { "name": "ZEYO", "url": "https://www.oases.so" },
+  "plugins": [
+    {
+      "name": "oases",
+      "source": "./",
+      "description": "Skills for Oases: keep, recall, organize, share, check in on and export what you love, from your AI app."
+    }
+  ]
+}
