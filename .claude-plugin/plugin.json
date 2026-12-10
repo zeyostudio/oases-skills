@@ -1,0 +1,18 @@
+{
+  "name": "oases",
+  "version": "0.1.0",
+  "description": "Skills for Oases: keep, recall, organize, share, check in on and export what you love, from your AI app.",
+  "author": {
+    "name": "ZEYO",
+    "url": "https://www.oases.so"
+  },
+  "homepage": "https://www.oases.so/ai",
+  "keywords": [
+    "oases",
+    "bookmarks",
+    "notes",
+    "places",
+    "memory"
+  ],
+  "privacyPolicyUrl": "https://www.oases.so/privacy"
+}
