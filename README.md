@@ -15,6 +15,16 @@ The skills rely on the Oases connector (`https://api.oases.so/mcp`). Connecting 
 | `oases-check-in` | See what changed and what is waiting for you |
 | `oases-export` | Download a file, a selection or a whole Oasis as a zip |
 
+## Install
+
+In Claude (web or desktop): Customize > Plugins > Add > Add marketplace, then enter `zeyostudio/oases-skills`.
+
+In Claude Code:
+
+```
+/plugin install oases --marketplace zeyostudio/oases-skills
+```
+
 ## How to use them
 
 Ask in plain words: "keep this link in my Lisbon Oasis", "what did I save about kitesurf?", "what's new in my Oases?". Your AI app picks the matching skill.

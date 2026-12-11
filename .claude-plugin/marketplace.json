@@ -1,6 +1,10 @@
 {
   "name": "oases-skills",
-  "owner": { "name": "ZEYO", "url": "https://www.oases.so" },
+  "description": "Skills for Oases, by ZEYO.",
+  "owner": {
+    "name": "ZEYO",
+    "url": "https://www.oases.so"
+  },
   "plugins": [
     {
       "name": "oases",
