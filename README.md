@@ -1,5 +1,7 @@
 # Oases skills
 
+[![skills.sh](https://skills.sh/b/zeyostudio/oases-skills)](https://skills.sh/zeyostudio/oases-skills)
+
 Skills that teach an AI app how to work with [Oases](https://www.oases.so), the place where you keep everything you love: links, photos, videos, notes, places, lists and documents, gathered in collections called Oases.
 
 The skills rely on the Oases connector (`https://api.oases.so/mcp`). Connecting it is explained at [oases.so/ai](https://www.oases.so/ai).
@@ -23,6 +25,12 @@ In Claude Code:
 
 ```
 /plugin install oases --marketplace zeyostudio/oases-skills
+```
+
+In any other agent that reads skills (Cursor, Codex, Gemini CLI and more):
+
+```
+npx skills add zeyostudio/oases-skills
 ```
 
 ## How to use them
