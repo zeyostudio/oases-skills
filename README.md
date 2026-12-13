@@ -43,4 +43,4 @@ The skills contain instructions only: no code and no credentials. Everything the
 
 ## Status
 
-Version 0.1.0, under test.
+Version 0.2.0, under test.
