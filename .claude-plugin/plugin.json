@@ -7,6 +7,10 @@
     "url": "https://www.oases.so"
   },
   "homepage": "https://www.oases.so/ai",
+  "repository": "https://github.com/zeyostudio/oases-skills",
+  "documentationUrl": "https://github.com/zeyostudio/oases-skills#readme",
+  "supportUrl": "https://www.oases.so/support",
+  "termsOfServiceUrl": "https://www.oases.so/terms",
   "keywords": [
     "oases",
     "bookmarks",
